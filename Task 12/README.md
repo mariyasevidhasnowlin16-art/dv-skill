@@ -40,13 +40,16 @@ Google Colab – Development environment
 Displays the first five records, dataset dimensions, column names, data types, numerical columns, categorical columns, and feature availability.
 
 5.2 Horsepower vs Price
-A scatter plot is used to analyze the relationship between automobile horsepower and price, with different fuel types represented using colors. image
+A scatter plot is used to analyze the relationship between automobile horsepower and price, with different fuel types represented using colors.
+<img width="560" height="395" alt="image" src="https://github.com/user-attachments/assets/edcefc7e-2aff-40f2-928e-a9ad17e10c5a" />
 
 5.3 Price Distribution Across Body Styles
-A box plot compares automobile prices across different body styles and helps identify price variations. image
+A box plot compares automobile prices across different body styles and helps identify price variations. 
+<img width="558" height="412" alt="image" src="https://github.com/user-attachments/assets/b08ea9bd-475e-47f5-af89-69b5b8d59483" />
 
 5.4 Average Price by Fuel Type and Engine Type
-A bar chart displays the average automobile price based on fuel type and engine type. image
+A bar chart displays the average automobile price based on fuel type and engine type. 
+<img width="590" height="367" alt="image" src="https://github.com/user-attachments/assets/b13716a3-5129-4d71-8030-9d8b06a96eec" />
 
 5.5 Combined MPG and Power-to-Weight Ratio
 Two new features are calculated:
@@ -56,7 +59,8 @@ Combined MPG: Average of city MPG and highway MPG.
 Power-to-Weight Ratio: Horsepower divided by curb weight.
 
 5.6 Correlation Heatmap
-A correlation heatmap is created to understand the relationships between engine size, horsepower, vehicle dimensions, weight, fuel efficiency, power-to-weight ratio, and price. image
+A correlation heatmap is created to understand the relationships between engine size, horsepower, vehicle dimensions, weight, fuel efficiency, power-to-weight ratio, and price. 
+<img width="657" height="526" alt="image" src="https://github.com/user-attachments/assets/7d3b3e47-f18e-47d5-9146-85303528478e" />
 
 5.7 Brand-Level Analysis
 Automobile manufacturers are compared based on:
@@ -64,10 +68,12 @@ Automobile manufacturers are compared based on:
 Average Price
 Average Horsepower
 Average Combined MPG
-A bar chart visualizes the average automobile price by manufacturer. image
+A bar chart visualizes the average automobile price by manufacturer
+<img width="653" height="336" alt="image" src="https://github.com/user-attachments/assets/3a691693-1ebf-43e2-bf49-14ea56aeae50" />
 
 5.8 Performance vs Fuel Efficiency
-A scatter plot compares power-to-weight ratio and combined MPG. Fuel types are represented using different colors, while bubble sizes represent automobile prices. image
+A scatter plot compares power-to-weight ratio and combined MPG. Fuel types are represented using different colors, while bubble sizes represent automobile prices. 
+<img width="646" height="401" alt="image" src="https://github.com/user-attachments/assets/c4f1eca2-4cf5-444b-8d1c-93bc6c13f9ac" />
 
 6. Key Outcomes
 Identified the relationship between horsepower and automobile pricing.
